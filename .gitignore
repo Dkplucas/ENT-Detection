@@ -1,0 +1,297 @@
+# ============================================================================
+# ENVIRONMENT VARIABLES (CRITICAL - NEVER COMMIT SECRETS!)
+# ============================================================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+backend/.env
+frontend/.env.local
+*.pem
+*.key
+*.crt
+secrets.json
+
+# ============================================================================
+# PYTHON - Virtual Environments & Cache
+# ============================================================================
+venv/
+.venv/
+env/
+ENV/
+.venv/
+*.py[cod]
+__pycache__/
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyc
+*.pyo
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+*.cover
+.env.bak
+
+# ============================================================================
+# NODE.JS - Dependencies & Build Artifacts
+# ============================================================================
+node_modules/
+package-lock.json.bak
+npm-debug.log*
+npm-error.log*
+yarn-debug.log*
+yarn-error.log*
+yarn-integrity
+.npm/
+.node_repl_history
+lerna-debug.log*
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ============================================================================
+# NEXT.JS SPECIFIC
+# ============================================================================
+.next/
+out/
+.nextjs/
+.vercel/
+.turbo/
+turbo.json.bak
+
+# ============================================================================
+# BUILD OUTPUT & ARTIFACTS
+# ============================================================================
+build/
+dist/
+.build/
+*.tsbuildinfo
+.cache/
+.eslintcache
+.parcel-cache
+
+# ============================================================================
+# DATABASE & DATA FILES
+# ============================================================================
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+.data/
+database.db
+app.db
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
+logs/
+log/
+*.log
+*.log.*
+api_server.log
+server.log
+error.log
+access.log
+debug.log
+pip-log.txt
+pip-delete-this-directory.txt
+.serverless/
+.fusebox/
+
+# ============================================================================
+# IDE & EDITOR CONFIGURATION
+# ============================================================================
+.vscode/
+.idea/
+.idea_modules/
+*.sublime-project
+*.sublime-workspace
+.eclipse/
+.project
+.pydevproject
+.settings/
+.jshintrc
+.jsbeautifyrc
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# ============================================================================
+# JetBrains IDEs
+# ============================================================================
+*.iml
+*.iws
+*.ipr
+.idea/
+out/
+.gradle/
+.classpath
+.factorypath
+
+# ============================================================================
+# Visual Studio Code
+# ============================================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# ============================================================================
+# WINDOWS & MAC OS
+# ============================================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.Thumbs.db
+.AppleDouble
+.LSOverride
+._*
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.apdisk
+
+# ============================================================================
+# LINUX
+# ============================================================================
+.directory
+.metadata
+
+# ============================================================================
+# DOCKER
+# ============================================================================
+.dockerignore
+.docker/
+docker-compose.override.yml
+.docker-compose.yml.bak
+
+# ============================================================================
+# TESTING & COVERAGE
+# ============================================================================
+.nyc_output/
+coverage/
+.coverage/
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.nox/
+.testmondata/
+
+# ============================================================================
+# PACKAGE MANAGERS
+# ============================================================================
+.npm/
+.node_repl_history
+npm-shrinkwrap.json.bak
+yarn.lock.bak
+pnpm-lock.yaml.bak
+
+# ============================================================================
+# RUNTIME & TEMPORARY
+# ============================================================================
+*.pid
+*.seed
+*.pid.lock
+tmp/
+temp/
+*.tmp
+.run/
+.cache/
+.tern-port
+.env.local.php
+.env.*.local.php
+
+# ============================================================================
+# SYSTEM FILES & MISC
+# ============================================================================
+.git/
+.gitkeep
+.keep
+.gitmodules
+*.orig
+*.patch
+*.rej
+.editorconfig.bak
+.prettierrc.bak
+.eslintrc.json.bak
+.env.example.bak
+*.bak
+*.backup
+*~
+.#*
+.\#*
+
+# ============================================================================
+# CREDENTIALS & SECRETS
+# ============================================================================
+.aws/
+.config/
+.credentials
+secrets.json
+tokens.json
+auth.json
+credentials.json
+.vault/
+.ssh/
+*.pem
+*.ppk
+*.key
+
+# ============================================================================
+# MISC BUILD & PROCESS FILES
+# ============================================================================
+.netlify/
+.now/
+.vercel/
+.env.production.local
+.env.test.local
+dist-*
+build-*
+*.exe
+*.dll
+*.dylib
+.fseventsd
+.FSEvents
